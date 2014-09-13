@@ -1,7 +1,7 @@
 Rendera is an open-source painting package, with an emphasis on photo restoration, but also works well for other artistic requirements.
 
-Features:
--Clone with any paint tool or blending mode, with mirror and edge-wrapping options.
+Features:<br>
+-Clone with any paint tool or blending mode, with mirror and edge-wrapping options.<br>
 -Interactive offset always at hand for seamless texture work.
 -Basic crop tool.
 -Photographic filters for restoration projects.
