@@ -41,6 +41,7 @@ Rendera is an open-source painting package, with an emphasis on photo restoratio
 -TGA: 32-bit, saves alpha channel.<br>
 -BMP: 24-bit, does not save alpha channel.<br>
 -JPG: 24-bit, does not save alpha channel.<br>
+-GIMP Palette support.<br>
 
 <b>Keyboard Controls:</b><br>
 -Shift+Click: set clone target (will show crosshair when cloning is enabled).<br>
