@@ -6,11 +6,13 @@ Rendera is an open-source painting package, with an emphasis on photo restoratio
 -Basic crop tool.<br>
 -Photographic filters for restoration projects.<br>
 -Text tool.<br>
+-Really crude flood fill tool.<br>
 
 <b>Paint Modes:</b><br>
 -Solid: hard-edge brushstrokes.<br>
--Coarse: soft edge, fast algorithm, good for cloning.<br>
--Fine: soft edge, slow algorithm, better for artwork.<br>
+-Coarse Airbrush: soft edge, fast algorithm, good for cloning.<br>
+-Fine Airbrush: soft edge, slow algorithm, better for artwork.<br>
+-Gaussian Blur: applies a blur filter to the brushstroke.<br>
 -Watercolor: tries to simulate watercolor.<br>
 -Chalk: tries to simulate chalk.<br>
 
@@ -23,6 +25,8 @@ Rendera is an open-source painting package, with an emphasis on photo restoratio
 -Alpha Subtract: erase from from the alpha channel.<br>
 -Smooth: smooth all channels, including alpha.<br>
 -Smooth (Color Only): smooth but preserve gray value, for smoothing edges in your colorized images.<br>
+-Sharpen: selectively sharpen an image.<br>
+-Palette Colors: use nearest palette color.<br>
 
 <b>Filters:</b><br>
 -Normalize: stretches RGB to minimum and maximum values.<br>
@@ -35,13 +39,16 @@ Rendera is an open-source painting package, with an emphasis on photo restoratio
 -Correction Matrix: corrects uneven dye fading in old faded photographs.<br>
 -Remove Dust: for scanned images, play with values until you remove the dust without blurring the image.<br>
 -Colorize: for making monochromatic images (sepia tones, etc).<br>
--Apply Palette: convert image to use only colors in the palette.<br>
+-Stained Glass: tries to simulate a stained glass window.<br>
+-Blur: gaussian blur.
+-Sharpen: sharpens the image (effects luminance information only to prevent color banding).
+-Artistic: tries to simulate some sort of painting.
 
 <b>File Support:</b><br>
--PNG: 32-bit, saves alpha channel.<br>
--TGA: 32-bit, saves alpha channel.<br>
--BMP: 24-bit, does not save alpha channel.<br>
--JPG: 24-bit, does not save alpha channel.<br>
+-PNG: full loading support, saving supports 8/24 bits plus alpha channel.<br>
+-TGA: 24/32 bit load, 32-bit load/save.<br>
+-BMP: 24-bit load save only, quite incomplete.<br>
+-JPG: 8/24 bit load, 24-bit saved.<br>
 -GIMP Palette support.<br>
 
 <b>Keyboard Controls:</b><br>
