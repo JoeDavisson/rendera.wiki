@@ -40,9 +40,9 @@ Rendera is an open-source painting package, with an emphasis on photo restoratio
 -Remove Dust: for scanned images, play with values until you remove the dust without blurring the image.<br>
 -Colorize: for making monochromatic images (sepia tones, etc).<br>
 -Stained Glass: tries to simulate a stained glass window.<br>
--Blur: gaussian blur.
--Sharpen: sharpens the image (effects luminance information only to prevent color banding).
--Artistic: tries to simulate some sort of painting.
+-Blur: gaussian blur.<br>
+-Sharpen: sharpens the image (effects luminance information only to prevent color banding).<br>
+-Artistic: tries to simulate some sort of painting.<br>
 
 <b>File Support:</b><br>
 -PNG: full loading support, saving supports 8/24 bits plus alpha channel.<br>
