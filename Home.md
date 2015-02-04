@@ -6,7 +6,7 @@ Rendera is an open-source painting package, with an emphasis on photo restoratio
 -Basic crop tool.<br>
 -Photographic filters for restoration projects.<br>
 -Text tool.<br>
--Really crude flood fill tool.<br>
+-Crude flood fill tool.<br>
 
 <b>Paint Modes:</b><br>
 -Solid: hard-edge brushstrokes.<br>
@@ -46,9 +46,9 @@ Rendera is an open-source painting package, with an emphasis on photo restoratio
 
 <b>File Support:</b><br>
 -PNG: full loading support, saving supports 8/24 bits plus alpha channel.<br>
--TGA: 24/32 bit load, 32-bit load/save.<br>
--BMP: 24-bit load save only, quite incomplete.<br>
--JPG: 8/24 bit load, 24-bit saved.<br>
+-Targa: 24/32 bit load, 32-bit load/save.<br>
+-Windows Bitmap: 24-bit load save only, quite incomplete.<br>
+-JPEG: 8/24 bit load, 24-bit saved.<br>
 -GIMP Palette support.<br>
 
 <b>Keyboard Controls:</b><br>
