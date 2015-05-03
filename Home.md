@@ -45,10 +45,10 @@ Rendera is an open-source painting package, with an emphasis on photo restoratio
 -Artistic: tries to simulate some sort of painting.<br>
 
 <b>File Support:</b><br>
--PNG: full loading support, saving supports 8/24 bits plus alpha channel.<br>
--Targa: 24/32 bit load, 32-bit load/save.<br>
--Windows Bitmap: 24-bit load save only, quite incomplete.<br>
--JPEG: 8/24 bit load, 24-bit saved.<br>
+-PNG: full loading support, saving supports 8/24/32 bits.<br>
+-Targa: 24/32 bit load, 32-bit save.<br>
+-Windows Bitmap: 24-bit load/save only.<br>
+-JPEG: 8/24 bit load, 24-bit save.<br>
 -GIMP Palette support.<br>
 
 <b>Keyboard Controls:</b><br>
