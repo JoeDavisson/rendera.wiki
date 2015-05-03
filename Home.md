@@ -38,18 +38,18 @@ Rendera is an open-source painting package, with an emphasis on photo restoratio
 -Invert Alpha: invert the alpha channel.<br>
 -Auto Correct: tries to automatically fix color/contrast problems.<br>
 -Correction Matrix: corrects uneven dye fading in old faded photographs.<br>
--Restore: Geoff Daniell's awesome automatic color restoration filter for old photographs.
+-Restore: Geoff Daniell's awesome automatic color restoration filter for old photographs.<br>
 -Remove Dust: for scanned images, play with values until you remove the dust without blurring the image.<br>
--Desaturate: remove color information.
+-Desaturate: remove color information.<br>
 -Colorize: for making monochromatic images (sepia tones, etc).<br>
 -Stained Glass: tries to simulate a stained glass window.<br>
 -Gaussian Blur: the ubiquitous blur algorithm.<br>
 -Sharpen: sharpens the image (affects luminance information only to prevent color banding).<br>
--Unsharp Mask: more flexible sharpening algorithm.
--Convolution Matrix: selection of generic matrix filters.
+-Unsharp Mask: more flexible sharpening algorithm.<br>
+-Convolution Matrix: selection of generic matrix filters.<br>
 -Artistic: tries to simulate some sort of painting.<br>
--Forward FFT: convert to complex representation.
--Inverse FFT: get picture back from complex representation.
+-Forward FFT: convert to complex representation.<br>
+-Inverse FFT: get picture back from complex representation.<br>
 
 <b>File Support:</b><br>
 -PNG: full loading support, saving supports 8/24/32 bits.<br>
