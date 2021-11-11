@@ -38,7 +38,6 @@ Rendera is an open-source painting package, with an emphasis on photo restoratio
 -Invert Alpha: invert the alpha channel.<br>
 -Auto Correct: tries to automatically fix color/contrast problems.<br>
 -Correction Matrix: corrects uneven dye fading in old faded photographs.<br>
--Restore: Geoff Daniell's awesome automatic color restoration filter for old photographs.<br>
 -Remove Dust: for scanned images, play with values until you remove the dust without blurring the image.<br>
 -Desaturate: remove color information.<br>
 -Colorize: for making monochromatic images (sepia tones, etc).<br>
