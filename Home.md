@@ -24,7 +24,6 @@ Rendera is an open-source painting package, with an emphasis on photo restoratio
 -Alpha Add: paint on the alpha channel.<br>
 -Alpha Subtract: erase from from the alpha channel.<br>
 -Smooth: smooth all channels, including alpha.<br>
--Smooth (Color Only): smooth but preserve gray value, for smoothing edges in your colorized images.<br>
 -Sharpen: selectively sharpen an image.<br>
 -Palette Colors: use nearest palette color.<br>
 
