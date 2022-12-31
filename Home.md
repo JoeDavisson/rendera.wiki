@@ -1,12 +1,12 @@
-Rendera is an open-source painting package, with an emphasis on photo restoration, but also works well for other artistic requirements.
+Rendera is an open-source painting package for digital painting, photo restoration, and seamless tiles.
 
 <b>Features:</b><br>
 -Clone with any paint tool or blending mode, with mirror and edge-wrapping options.<br>
--Interactive offset always at hand for seamless texture work.<br>
--Basic crop tool.<br>
+-Interactive offset.<br>
+-Crop tool.<br>
 -Photographic filters for restoration projects.<br>
 -Text tool.<br>
--Crude flood fill tool.<br>
+-Flood fill with feathering option.<br>
 
 <b>Paint Modes:</b><br>
 -Solid: hard-edge brushstrokes.<br>
