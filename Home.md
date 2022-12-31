@@ -57,6 +57,6 @@ Rendera is an open-source painting package, with an emphasis on photo restoratio
 -GIMP Palette support.<br>
 
 <b>Keyboard Controls:</b><br>
--Shift+Click: set clone target (will show crosshair when cloning is enabled).<br>
+-Alt+Click: set clone target (will show crosshair when cloning is enabled).<br>
 -Cursor Keys: move around image.<br>
 -Escape: cancels current operation if it's taking too long.<br>
