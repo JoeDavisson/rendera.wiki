@@ -1,7 +1,7 @@
 Rendera is an open-source painting package for digital painting, photo restoration, and seamless tiles.
 
 <b>Features:</b><br>
--Clone with any paint tool or blending mode, with mirror and edge-wrapping options.<br>
+-Clone with any paint tool or blending mode.<br>
 -Interactive offset.<br>
 -Crop tool.<br>
 -Photographic filters for restoration projects.<br>
@@ -15,6 +15,8 @@ Rendera is an open-source painting package for digital painting, photo restorati
 -Gaussian Blur: applies a blur filter to the brushstroke.<br>
 -Watercolor: tries to simulate watercolor.<br>
 -Chalk: tries to simulate chalk.<br>
+-Texture: fractal textures.<br>
+-Average: takes an average of the colors in the brushstroke.
 
 <b>Blending modes:</b><br>
 -Normal: regular RGB blending.<br>
@@ -24,18 +26,16 @@ Rendera is an open-source painting package for digital painting, photo restorati
 -Alpha Add: paint on the alpha channel.<br>
 -Alpha Subtract: erase from from the alpha channel.<br>
 -Smooth: smooth all channels, including alpha.<br>
--Sharpen: selectively sharpen an image.<br>
--Palette Colors: use nearest palette color.<br>
 
 <b>Filters:</b><br>
 -Normalize: stretches RGB to minimum and maximum values.<br>
 -Equalize: does the above but with equal spacing.<br>
 -Value Stretch: equalize, but preserve overall color-cast of image.<br>
 -Saturate: equalize saturation (sometimes helps restore color).<br>
--Rotate Hue: for making fine adjustments to hue, can preserve the gray value also.<br>
+-Rotate Hue: for making fine adjustments to hue.<br>
 -Invert: invert RGB channels.<br>
 -Invert Alpha: invert the alpha channel.<br>
--Auto Correct: tries to automatically fix color/contrast problems.<br>
+-Restore: tries to automatically fix color/contrast problems.<br>
 -Correction Matrix: corrects uneven dye fading in old faded photographs.<br>
 -Remove Dust: for scanned images, play with values until you remove the dust without blurring the image.<br>
 -Desaturate: remove color information.<br>
@@ -45,9 +45,7 @@ Rendera is an open-source painting package for digital painting, photo restorati
 -Sharpen: sharpens the image (affects luminance information only to prevent color banding).<br>
 -Unsharp Mask: more flexible sharpening algorithm.<br>
 -Convolution Matrix: selection of generic matrix filters.<br>
--Artistic: tries to simulate some sort of painting.<br>
--Forward FFT: convert to complex representation.<br>
--Inverse FFT: get picture back from complex representation.<br>
+-Painting: tries to simulate some sort of painting.<br>
 
 <b>File Support:</b><br>
 -PNG: full loading support, saving supports 8/24/32 bits.<br>
